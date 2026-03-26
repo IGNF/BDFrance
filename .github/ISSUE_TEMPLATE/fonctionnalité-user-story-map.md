@@ -13,4 +13,6 @@ assignees: ''
 
 **Description de la fonctionnalité** : 
 
+**Livrable / comment on valide** :
+
 **Interdépendances** :
