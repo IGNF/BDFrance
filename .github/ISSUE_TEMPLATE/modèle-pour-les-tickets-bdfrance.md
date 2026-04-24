@@ -1,18 +1,18 @@
 ---
-name: Fonctionnalité User Story Map
-about: Transcription du mural
-title: "[USM]"
+name: Modèle pour les tickets BDFrance
+about: modèle à utiliser pour les tickets, saufs bugs
+title: ''
 labels: ''
 assignees: ''
 
 ---
 
 **Activité concernée** : 
-**Étape pour accomplir l'activité** : 
 **Utilisateur concerné** : 
 
 **Description de la fonctionnalité** : 
 
 **Livrable / comment on valide** :
 
-**Interdépendances** :
+Au minimum : 
+Au maximum :
